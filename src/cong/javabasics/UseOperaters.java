@@ -13,6 +13,7 @@ System.out.println(b);
 System.out.println("c:"+c);
 
 //check a member is divisible by both 3 and 4 
+
 System.out.println(3==0);
 System.out.println(3!=0);
 System.out.println(3!=3);
@@ -37,6 +38,7 @@ System.out.println("eligibility for marriage");
 System.out.println("age;22 to 32");
 
 int age =21;
+
 System.out.println(age>=22 && age<=32);
 System.out.println("========================================");
 
