@@ -1,4 +1,4 @@
-package cong.javabasics;
+package com.javabasics;
 
 public class UseOperaters {
 
